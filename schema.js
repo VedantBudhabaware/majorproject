@@ -7,10 +7,6 @@ module.exports.listingSchema = Joi.object({
         price: Joi.number().required().min(0),
         location: Joi.string().required(),
         country: Joi.string().required(),
-    //     image: Joi.object({         here we have remove image validatio schema due to error 
-    //         url: Joi.string().uri().required(),
-    //         filename: Joi.string().optional()
-    //     }).required()
     }).required()
 });
 module.exports.reviewSchema = Joi.object({
